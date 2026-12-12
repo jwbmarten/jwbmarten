@@ -2,7 +2,7 @@
 
 I'm a software developer with a master's in Computer and Information Technology from the University of Pennsylvania and over five years of professional experience in exploration geoscience at ExxonMobil.
 
-I'm particularly interested in full-stack development, distributed systems, backend engineering, and database performance.
+I'm particularly interested in full-stack development, self-hosting, distributed systems, and backend engineering.
 
 ### Selected Projects
 
