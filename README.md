@@ -6,9 +6,9 @@ I'm particularly interested in full-stack development, distributed systems, back
 
 ### Selected Projects
 
-- **[AskSauron](https://github.com/jwbmarten/AskSauron)** — Distributed search engine built from scratch in Java, crawling over one million web pages.
-- **[PulseCheck](https://github.com/jwbmarten/Pulse-Check)** — Full-stack healthcare analytics platform with large-scale data processing and query optimization.
-- **[Memory Card](https://github.com/jwbmarten/memory-card)** — Self-hosted gaming analytics and automation platform.
+- **[AskSauron](https://github.com/jwbmarten/AskSauron)** — Distributed Java search engine that crawled 1M+ web pages across eight EC2 instances.
+- **[PulseCheck](https://github.com/jwbmarten/Pulse-Check)** — Healthcare analytics platform working with 457M database rows and achieving a 600× speedup on a key query.
+- **[Memory Card](https://github.com/jwbmarten/memory-card)** — Self-hosted gaming analytics platform with Discord integration, historical statistics and interactive dashboards.
 
 ### Technologies
 
